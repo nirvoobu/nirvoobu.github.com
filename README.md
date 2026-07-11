@@ -1,2 +1,3 @@
-# nirvoobu.github.com
-Welcome to JOE AND LIAM'S LIBRARY!! 
+<html>
+  <body><h1>If you opened this link from itch.io, you're safe. If you wrote this link down, then Į̸̯̫͚͔̘̭̽̋̈́͂̈́̔̀̈́̎͌M̵̝̠͒͊̔̄͒̐̐̽̈́̈̕̚ ̶̞̋̽̀͌̔̍̒̈́̽̏̄͋L̸̢̝͇͔̹̼͉̤̙͇̯͋̍̍ͅƠ̴̧͚͇̘͔̬̞̩̮̼̭̮̆͛́̎̒̅͝͝O̴̖̜͔͍̜̜̎̍͂̋̈́̐ͅK̵̘̻͍̯͂́́̆͒̾͑͋͗̀̂Ì̶̬̰̮̦̪̪̦̹̣̫̺͜͠ͅŇ̷̡̫̹̙̘̖͓̼̺̺̭͠ͅG̸̝͌̽̈́̋̇ͅ ̸̡̛͚̼̼͕̝̖̲͕͖̮́̾̄͆̾̅̅̓͑̀́̇͜͜F̸̢̼͙̭̻̝̲̫̂̈́͆͐̊͋̀̔̎̈́͑̾͠͝Ơ̶̹̤̙̘͊̎͌͝R̸̡̺̰̟̳̻̯̊̀̋̓̎̀̑̕͠͠ ̷̝̯̤͍̬͈̮̙̬̭̲̰̹̤̱̈́Y̸͎͆̄̐͜ͅǑ̵̖͎͖̍Ų̵̫͎̽̀̄̋̄͒͝</h1></body>
+</html>
